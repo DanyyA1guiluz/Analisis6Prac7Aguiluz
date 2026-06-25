@@ -1,0 +1,15 @@
+<api>
+  <jcw-types>
+    <type name="MainActivity" package="crc64c1749339008d47b8" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="Analisis6Prac7Aguiluz.MainActivity, Analisis6Prac7Aguiluz">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc64c1749339008d47b8" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="Analisis6Prac7Aguiluz.MainApplication, Analisis6Prac7Aguiluz" application_constructor="MainApplication" />
+  </jcw-types>
+  <acw-types partial-assembly-name="Analisis6Prac7Aguiluz" module-name="Analisis6Prac7Aguiluz.dll">
+    <type assembly-qualified-name="Analisis6Prac7Aguiluz.MainActivity, Analisis6Prac7Aguiluz, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="analisis6prac7aguiluz.MainActivity" java-key="crc64c1749339008d47b8.MainActivity" managed-key="Analisis6Prac7Aguiluz.MainActivity" partial-assembly-qualified-name="Analisis6Prac7Aguiluz.MainActivity, Analisis6Prac7Aguiluz" />
+    <type assembly-qualified-name="Analisis6Prac7Aguiluz.MainApplication, Analisis6Prac7Aguiluz, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="analisis6prac7aguiluz.MainApplication" java-key="crc64c1749339008d47b8.MainApplication" managed-key="Analisis6Prac7Aguiluz.MainApplication" partial-assembly-qualified-name="Analisis6Prac7Aguiluz.MainApplication, Analisis6Prac7Aguiluz" />
+  </acw-types>
+</api>

@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="Analisis6Prac7Aguiluz" mvid="1279b6a5a38c4edf8dfb946e3ed6f16b">
+  <java-to-managed>
+    <entry java-name="crc64c1749339008d47b8/MainActivity" managed-name="Analisis6Prac7Aguiluz.MainActivity, Analisis6Prac7Aguiluz" managed-type-token-id="33554442" />
+    <entry java-name="crc64c1749339008d47b8/MainApplication" managed-name="Analisis6Prac7Aguiluz.MainApplication, Analisis6Prac7Aguiluz" managed-type-token-id="33554443" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc64c1749339008d47b8/MainActivity" managed-name="Analisis6Prac7Aguiluz.MainActivity, Analisis6Prac7Aguiluz" managed-type-token-id="33554442" />
+    <entry java-name="crc64c1749339008d47b8/MainApplication" managed-name="Analisis6Prac7Aguiluz.MainApplication, Analisis6Prac7Aguiluz" managed-type-token-id="33554443" />
+  </managed-to-java>
+</api>
